@@ -26,7 +26,7 @@ app.post('/send-email', async (req, res) => {
   }
 
   const mailOptions = {
-    from: process.env.EMAIL_USER,
+    from: '"Website Notification" <arrashoussemdhaieddine19@gmail.com>',
     to: 'reservation@hotel-downtown.com', // you can change this to any recipient
     subject: `New Contact Form Submission from ${name}`,
     text: `
