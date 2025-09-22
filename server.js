@@ -27,7 +27,7 @@ app.post('/send-email', async (req, res) => {
 
   const mailOptions = {
     from: process.env.EMAIL_USER,
-    to: process.env.EMAIL_USER, // you can change this to any recipient
+    to: 'reservation@hotel-downtown.com', // you can change this to any recipient
     subject: `New Contact Form Submission from ${name}`,
     text: `
 Name: ${name}
